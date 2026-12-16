@@ -17,3 +17,4 @@ data/
 # Ignorer les caches Python
 __pycache__/
 .ipynb_checkpoints/
+!results.log
