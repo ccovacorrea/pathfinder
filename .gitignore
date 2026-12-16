@@ -1,0 +1,19 @@
+# Ignorer les données et images
+data/
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.npy
+*.zip
+
+# Ignorer les poids de modèles et logs
+*.pt
+*.pth
+*.pkl
+*.h5
+*.log
+
+# Ignorer les caches Python
+__pycache__/
+.ipynb_checkpoints/
