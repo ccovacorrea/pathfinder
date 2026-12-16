@@ -1,27 +1,8 @@
-# ---
-# jupyter:
-#   jupytext:
-#     text_representation:
-#       extension: .py
-#       format_name: percent
-#   kernelspec:
-#     display_name: Python 3
-#     language: python
-#     name: python3
-# ---
-
-# %% [markdown]
-# # Défi Pathfinder — notebook de démarrage
-#
-# Ce notebook télécharge les données, montre quelques exemples, calcule une
-# baseline naïve, entraîne un petit U-Net et produit un fichier de soumission.
-#
-# Placez `pathfinder_data.py` dans le même dossier que ce notebook.
-# Sur Colab : `!wget https://raw.githubusercontent.com/rtavenar/defi-pathfinder/main/pathfinder_data.py`
-
-# %%
-import matplotlib.pyplot as plt
+import time
 import numpy as np
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
 
 from pathfinder_data import dice_score, load_test, load_train, save_submission
 
@@ -30,57 +11,23 @@ X_test = load_test()
 print("train :", X.shape, Y.shape, "| test :", X_test.shape)
 print("fraction de pixels positifs dans les masques :", Y.mean().round(4))
 
-# %% [markdown]
-# ## Visualiser quelques exemples
-# En haut l'image d'entrée, en bas le masque à prédire.
-
-# %%
-fig, axes = plt.subplots(2, 4, figsize=(14, 7))
-for k in range(4):
-    axes[0, k].imshow(X[k], cmap="gray")
-    axes[1, k].imshow(Y[k], cmap="gray")
-    for ax in axes[:, k]:
-        ax.set_axis_off()
-axes[0, 0].set_title("entrée")
-axes[1, 0].set_title("cible")
-plt.tight_layout()
-
-# %% [markdown]
-# ## Découpage train / validation
-# Le jeu de test n'a pas de masques : on garde une partie du train pour
-# estimer le score localement avant de soumettre.
-
-# %%
+# Découpage train / validation fixe (ne pas modifier)
 rng = np.random.default_rng(0)
 perm = rng.permutation(len(X))
 n_val = 500
 idx_val, idx_tr = perm[:n_val], perm[n_val:]
 
-# %% [markdown]
-# ## Baseline 1 : seuillage de l'image
-# On prédit « chemin » pour tout pixel allumé. Ce score est un plancher :
-# il prédit *toutes* les courbes, y compris les distractrices.
 
-# %%
 def threshold_baseline(images, thr=127):
-    flip = images.mean() > 127  # au cas où le fond serait clair
+    flip = images.mean() > 127
     return (images < thr) if flip else (images > thr)
 
 
 print("Dice (validation), seuillage :", round(dice_score(threshold_baseline(X[idx_val]), Y[idx_val]), 4))
 
-# %% [markdown]
-# ## Baseline 2 : un petit U-Net (PyTorch)
-# Un GPU est vivement conseillé (Colab, Kaggle notebooks...).
-# Les images sont converties en float **par batch** pour limiter la mémoire.
-
-# %%
-import torch
-import torch.nn as nn
-import torch.nn.functional as F
-
 device = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
-print("device :", device)
+use_amp = device == "cuda"
+print("device :", device, "| AMP fp16 :", use_amp)
 
 
 class Block(nn.Module):
@@ -121,11 +68,11 @@ class UNet(nn.Module):
         for upconv, block in zip(self.upconv, self.up):
             x = upconv(x)
             x = block(torch.cat([x, skips.pop()], dim=1))
-        return self.head(x)  # logits
+        return self.head(x)
 
 
 def to_tensor(batch):
-    return torch.from_numpy(batch).float().div_(255.0).unsqueeze(1).to(device)
+    return torch.from_numpy(batch).to(device).unsqueeze(1).float().div_(255.0)
 
 
 def soft_dice_loss(logits, target, eps=1.0):
@@ -136,40 +83,60 @@ def soft_dice_loss(logits, target, eps=1.0):
 
 
 @torch.no_grad()
-def predict(model, images, batch_size=16):
+def predict(model, images, batch_size=8):
     model.eval()
     out = []
     for i in range(0, len(images), batch_size):
-        out.append(torch.sigmoid(model(to_tensor(images[i:i + batch_size]))).squeeze(1).cpu().numpy())
+        xb = to_tensor(images[i:i + batch_size])
+        with torch.amp.autocast("cuda", dtype=torch.float16, enabled=use_amp):
+            logits = model(xb)
+        out.append(torch.sigmoid(logits.float()).squeeze(1).cpu().numpy())
     return np.concatenate(out)
 
 
-# %%
 model = UNet().to(device)
 opt = torch.optim.Adam(model.parameters(), lr=1e-3)
-n_epochs, batch_size = 5, 8
+scaler = torch.amp.GradScaler("cuda", enabled=use_amp)
+n_epochs, batch_size = 5, 4
+
+best_val_dice = -1.0
+best_state = None
 
 for epoch in range(n_epochs):
+    t0 = time.time()
+    if use_amp:
+        torch.cuda.reset_peak_memory_stats()
     model.train()
     order = rng.permutation(idx_tr)
-    losses = []
+    loss_sum = torch.zeros((), device=device)
+    n_batches = 0
     for i in range(0, len(order), batch_size):
         b = np.sort(order[i:i + batch_size])
-        xb, yb = to_tensor(X[b]), torch.from_numpy(Y[b]).float().unsqueeze(1).to(device)
-        logits = model(xb)
-        loss = F.binary_cross_entropy_with_logits(logits, yb) + soft_dice_loss(logits, yb)
-        opt.zero_grad()
-        loss.backward()
-        opt.step()
-        losses.append(loss.item())
+        xb = to_tensor(X[b])
+        yb = torch.from_numpy(Y[b]).to(device).unsqueeze(1).float()
+        opt.zero_grad(set_to_none=True)
+        with torch.amp.autocast("cuda", dtype=torch.float16, enabled=use_amp):
+            logits = model(xb)
+        # Perte calculée en float32 pour éviter tout overflow fp16 sur 512x512
+        logits_f = logits.float()
+        loss = F.binary_cross_entropy_with_logits(logits_f, yb) + soft_dice_loss(logits_f, yb)
+        scaler.scale(loss).backward()
+        scaler.step(opt)
+        scaler.update()
+        loss_sum += loss.detach()
+        n_batches += 1
+    avg_loss = (loss_sum / n_batches).item()
     val_dice = dice_score(predict(model, X[idx_val]) > 0.5, Y[idx_val])
-    print(f"époque {epoch + 1} : loss={np.mean(losses):.4f}  Dice val={val_dice:.4f}")
+    dt = time.time() - t0
+    vram_str = f" | VRAM max={torch.cuda.max_memory_allocated() / 1e6:.0f} Mo" if use_amp else ""
+    print(f"époque {epoch + 1} : loss={avg_loss:.4f}  Dice val={val_dice:.4f}  ({dt:.1f}s){vram_str}", flush=True)
+    if val_dice > best_val_dice:
+        best_val_dice = val_dice
+        best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
 
-# %% [markdown]
-# ## Prédire sur le test et soumettre
-# `save_submission` écrit `submission.zip`. Pour soumettre : ouvrez une issue
-# « Soumission » sur le dépôt du défi et glissez-déposez ce fichier.
+if best_state is not None:
+    model.load_state_dict(best_state)
+print(f"VAL_DICE: {best_val_dice:.4f}")
 
-# %%
 pred_test = predict(model, X_test)
-save_submission(pred_test, "submission.zip", expected_shape=X_test.shape)
+save_submission(pred_test, "submission_candidate.zip", expected_shape=X_test.shape)

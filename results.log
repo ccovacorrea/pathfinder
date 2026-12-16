@@ -1,0 +1,1 @@
+2026-12-17 | baseline UNet(16,32,64,128) AMP fp16 bs=4 5ep | VAL_DICE=0.6326 | GARDÉ | 190s/ep, VRAM 770 Mo
