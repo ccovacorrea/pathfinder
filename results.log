@@ -1,1 +1,2 @@
 2026-12-17 | baseline UNet(16,32,64,128) AMP fp16 bs=4 5ep | VAL_DICE=0.6326 | GARDÉ | 190s/ep, VRAM 770 Mo
+2026-12-17 | UNetHGRU(8,16,32,48) steps=10 deep-sup D4 AdamW cosine 12ep bs=4 AMP | VAL_DICE=0.9451 | GARDÉ | 226s/ep, VRAM 860 Mo, 223k params, best ep11
