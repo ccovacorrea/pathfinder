@@ -1,0 +1,21 @@
+=== 2026-12-18 09:30:02 ===
+Meilleur VAL_DICE actuel (results.log) : 0.945100
+--- Phase 1 : gemini-3-flash-preview (09:30:02) ---
+Warning: 256-color support not detected. Using a terminal with at least 256-color support is recommended for a better visual experience.
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+J'ai implémenté une amélioration ciblée combinant une **Tversky Loss** ($\alpha=0.3, \beta=0.7$) pour favoriser le rappel sur les pointillés et une **inférence TTA D4** (8 vues) avec optimisation du seuil sur la validation. Le script `starter.py` gère désormais le mode `SANITY_ONLY` et s'auto-limite à 3850s pour respecter le budget temps.
+
+La vérification a confirmé `SANITY_OK` (VRAM < 3200 Mo et stabilité numérique).
+
+```bash
+# Résumé des actions :
+# 1. Hypothèse : Tversky Loss + TTA D4 + Seuil optimal.
+# 2. starter.py : Mis à jour avec gestion SANITY_ONLY, Tversky, TTA et Time-limit.
+# 3. Sanity check : Réussi.
+```
+
+L'entraînement complet sera lancé par `run_defi.sh`.
+Phase 1 OK avec gemini-3-flash-preview (09:31:10).
+--- Phase 2 : entraînement lancé (09:31:10) | Remplacement de la Dice Loss par une Tversky Loss (alpha=0.3, beta=0.7) et ajout d'une inférence TTA D4 avec optimisation du seuil pour mie ---

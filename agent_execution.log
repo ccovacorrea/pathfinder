@@ -1,0 +1,426 @@
+=== 2026-12-16 23:48:44 ===
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+=== 2026-12-16 23:53:13 ===
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+Attempt 1 failed with status 503. Retrying with backoff... _ApiError: {"error":{"message":"{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n","code":503,"status":"Service Unavailable"}}
+    at throwErrorIfNotOK (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281499:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281262:7
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24) {
+  status: 503
+}
+Attempt 2 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281337:13
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+Attempt 3 failed with status 503. Retrying with backoff... _ApiError: {"error":{"message":"{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n","code":503,"status":"Service Unavailable"}}
+    at throwErrorIfNotOK (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281499:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281262:7
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24) {
+  status: 503
+}
+Attempt 4 failed with status 503. Retrying with backoff... _ApiError: {"error":{"message":"{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n","code":503,"status":"Service Unavailable"}}
+    at throwErrorIfNotOK (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281499:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281262:7
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24) {
+  status: 503
+}
+Attempt 5 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281337:13
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+Attempt 6 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281337:13
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+Attempt 7 failed with status 503. Retrying with backoff... _ApiError: {"error":{"message":"{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n","code":503,"status":"Service Unavailable"}}
+    at throwErrorIfNotOK (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281499:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281262:7
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24) {
+  status: 503
+}
+Attempt 8 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281337:13
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+Attempt 9 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281337:13
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+Attempt 10 failed: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.. Max attempts reached
+Error when talking to Gemini API Full report available at: /tmp/gemini-client-error-Turn.run-sendMessageStream-2026-12-16T23-02-39-344Z.json RetryableQuotaError: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+    at classifyGoogleError (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331053:14)
+    at retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331822:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:14396:26
+    at async main (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:19941:5) {
+  cause: {
+    code: 503,
+    message: 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.',
+    details: []
+  },
+  retryDelayMs: undefined,
+  status: 503
+}
+An unexpected critical error occurred: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (Status: 503)
+=== 2026-12-17 01:08:43 ===
+--- Tentative 1/3 (01:08:43) ---
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+Attempt 1 failed with status 503. Retrying with backoff... _ApiError: {"error":{"message":"{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n","code":503,"status":"Service Unavailable"}}
+    at throwErrorIfNotOK (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281499:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281262:7
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24) {
+  status: 503
+}
+Attempt 2 failed with status 503. Retrying with backoff... _ApiError: {"error":{"message":"{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n","code":503,"status":"Service Unavailable"}}
+    at throwErrorIfNotOK (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281499:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281262:7
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24) {
+  status: 503
+}
+Attempt 3 failed with status 503. Retrying with backoff... _ApiError: {"error":{"message":"{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n","code":503,"status":"Service Unavailable"}}
+    at throwErrorIfNotOK (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281499:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281262:7
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24) {
+  status: 503
+}
+Attempt 4 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281337:13
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+Error when talking to Gemini API Full report available at: /tmp/gemini-client-error-Turn.run-sendMessageStream-2026-12-17T00-15-21-703Z.json TerminalQuotaError: You have exhausted your daily quota on this model.
+    at classifyGoogleError (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331064:16)
+    at retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331822:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:14396:26
+    at async main (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:19941:5) {
+  cause: {
+    code: 429,
+    message: 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n' +
+      '* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n' +
+      'Please retry in 7h44m38.313030623s.',
+    details: [ [Object], [Object], [Object] ]
+  },
+  retryDelayMs: undefined,
+  reason: undefined,
+  status: 429
+}
+An unexpected critical error occurred: You have exhausted your daily quota on this model. (Status: 429)
+API saturée (503).
+--- Tentative 2/3 (01:16:21) ---
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+Attempt 1 failed with status 503. Retrying with backoff... _ApiError: {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status":"UNAVAILABLE"}}
+    at throwErrorIfNotOK (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281499:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281250:7
+    at async Models.generateContent (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282309:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335519:26
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async BaseLlmClient._generateWithRetry (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:332118:14)
+    at async BaseLlmClient.generateJson (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331996:20)
+    at async NumericalClassifierStrategy.route (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:382688:28) {
+  status: 503
+}
+Error when talking to Gemini API Full report available at: /tmp/gemini-client-error-Turn.run-sendMessageStream-2026-12-17T00-16-34-123Z.json TerminalQuotaError: You have exhausted your daily quota on this model.
+    at classifyGoogleError (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331064:16)
+    at retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331822:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:14396:26
+    at async main (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:19941:5) {
+  cause: {
+    code: 429,
+    message: 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n' +
+      '* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n' +
+      'Please retry in 7h43m25.896277588s.',
+    details: [ [Object], [Object], [Object] ]
+  },
+  retryDelayMs: undefined,
+  reason: undefined,
+  status: 429
+}
+An unexpected critical error occurred: You have exhausted your daily quota on this model. (Status: 429)
+API saturée (503).
+--- Tentative 3/3 (01:17:34) ---
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+Error when talking to Gemini API Full report available at: /tmp/gemini-client-error-Turn.run-sendMessageStream-2026-12-17T00-17-41-451Z.json TerminalQuotaError: You have exhausted your daily quota on this model.
+    at classifyGoogleError (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331064:16)
+    at retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331822:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:14396:26
+    at async main (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:19941:5) {
+  cause: {
+    code: 429,
+    message: 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n' +
+      '* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n' +
+      'Please retry in 7h42m18.571613765s.',
+    details: [ [Object], [Object], [Object] ]
+  },
+  retryDelayMs: undefined,
+  reason: undefined,
+  status: 429
+}
+An unexpected critical error occurred: You have exhausted your daily quota on this model. (Status: 429)
+Échec (code 1), arrêt.
+=== 2026-12-17 11:09:07 ===
+--- Tentative 1/2 (11:09:07) ---
+=== 2026-12-17 11:27:28 ===
+--- Tentative 1/2 (11:27:28) ---
+=== 2026-12-17 11:33:15 : run déjà en cours, ignoré ===
+=== 2026-12-17 11:38:44 ===
+--- Modèle : gemini-3-flash-preview (11:38:44) ---
+=== Modèle : gemini-3-flash-preview (11:38:44) ===
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+ATTENTION : arrêt du fallback après modification ou résultat (gemini-3-flash-preview) pour vérification manuelle.
+=== 2026-12-17 12:49:02 ===
+Meilleur VAL_DICE actuel (results.log) : 0.945100
+--- Phase 1 : gemini-3-flash-preview (12:49:02) ---
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+Augmentation de la profondeur du hGRU (steps=14) et de la largeur du bottleneck (64 canaux) pour mieux capturer les dépendances longue distance.
+Phase 1 OK avec gemini-3-flash-preview (12:49:52).
+--- Phase 2 : entraînement lancé (12:49:52) | Augmentation de la profondeur du hGRU (steps=14) et de la largeur du bottleneck (64 canaux) pour mieux capturer les dépendances longue dist ---
+--- Phase 2 terminée (code 0, 13:50:11) ---
+=== Non retenu : 0.9383 <= 0.945100 ===
+=== 2026-12-17 14:05:36 ===
+Meilleur VAL_DICE actuel (results.log) : 0.945100
+--- Phase 1 : gemini-3-flash-preview (14:05:36) ---
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+Error when talking to Gemini API Full report available at: /tmp/gemini-client-error-Turn.run-sendMessageStream-2026-12-17T13-05-38-763Z.json TerminalQuotaError: You have exhausted your daily quota on this model.
+    at classifyGoogleError (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331064:16)
+    at retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331822:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:14396:26
+    at async main (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:19941:5) {
+  cause: {
+    code: 429,
+    message: 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n' +
+      '* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n' +
+      'Please retry in 18h54m21.377042558s.',
+    details: [ [Object], [Object], [Object] ]
+  },
+  retryDelayMs: undefined,
+  reason: undefined,
+  status: 429
+}
+An unexpected critical error occurred: You have exhausted your daily quota on this model. (Status: 429)
+gemini-3-flash-preview indisponible (code 1), passage au suivant.
+--- Phase 1 : gemini-2.5-pro (14:05:43) ---
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+Error when talking to Gemini API Full report available at: /tmp/gemini-client-error-Turn.run-sendMessageStream-2026-12-17T13-05-45-803Z.json ModelNotFoundError: This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+    at classifyGoogleError (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331004:12)
+    at retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331822:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)
+    at async GeminiClient.processTurn (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)
+    at async GeminiClient.sendMessageStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:14396:26
+    at async main (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/gemini-YFRK5MEP.js:19941:5) {
+  code: 404
+}
+An unexpected critical error occurred: This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+gemini-2.5-pro indisponible (code 1), passage au suivant.
+--- Phase 1 : gemini-3.5-flash-lite (14:05:50) ---
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+Attempt 1 failed with status 503. Retrying with backoff... _ApiError: {"error":{"message":"{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n","code":503,"status":"Service Unavailable"}}
+    at throwErrorIfNotOK (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281499:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281262:7
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24) {
+  status: 503
+}
+Attempt 1 failed with status 503. Retrying with backoff... _ApiError: {"error":{"message":"{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n","code":503,"status":"Service Unavailable"}}
+    at throwErrorIfNotOK (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281499:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281262:7
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24) {
+  status: 503
+}
+Attempt 1 failed with status 503. Retrying with backoff... _ApiError: {"error":{"message":"{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n","code":503,"status":"Service Unavailable"}}
+    at throwErrorIfNotOK (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281499:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281262:7
+    at async Models.generateContentStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18
+    at async file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22
+    at async retryWithBackoff (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)
+    at async Turn.run (file:///opt/anaconda3_py310/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24) {
+  status: 503
+}
+SANITY_OK
+Phase 1 OK avec gemini-3.5-flash-lite (14:07:51).
+--- Phase 2 : entraînement lancé (14:07:51) | Fine-tuning de best_model.pt pendant 10 epochs supplémentaires avec AdamW lr=2e-4 et CosineAnnealingLR ---
+--- Phase 2 terminée (code 0, 14:44:47) ---
+Métriques : 213s/ep, VRAM 860 Mo (pic 1711 Mo), 223k params, best ep10/10
+=== Non retenu : 0.8271 <= 0.945100 ===
+=== 2026-12-18 09:30:02 ===
+Meilleur VAL_DICE actuel (results.log) : 0.945100
+--- Phase 1 : gemini-3-flash-preview (09:30:02) ---
+Warning: 256-color support not detected. Using a terminal with at least 256-color support is recommended for a better visual experience.
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Ripgrep is not available. Falling back to GrepTool.
+J'ai implémenté une amélioration ciblée combinant une **Tversky Loss** ($\alpha=0.3, \beta=0.7$) pour favoriser le rappel sur les pointillés et une **inférence TTA D4** (8 vues) avec optimisation du seuil sur la validation. Le script `starter.py` gère désormais le mode `SANITY_ONLY` et s'auto-limite à 3850s pour respecter le budget temps.
+
+La vérification a confirmé `SANITY_OK` (VRAM < 3200 Mo et stabilité numérique).
+
+```bash
+# Résumé des actions :
+# 1. Hypothèse : Tversky Loss + TTA D4 + Seuil optimal.
+# 2. starter.py : Mis à jour avec gestion SANITY_ONLY, Tversky, TTA et Time-limit.
+# 3. Sanity check : Réussi.
+```
+
+L'entraînement complet sera lancé par `run_defi.sh`.
+Phase 1 OK avec gemini-3-flash-preview (09:31:10).
+--- Phase 2 : entraînement lancé (09:31:10) | Remplacement de la Dice Loss par une Tversky Loss (alpha=0.3, beta=0.7) et ajout d'une inférence TTA D4 avec optimisation du seuil pour mie ---

@@ -1,0 +1,14 @@
+Epoch 1/15 : loss=0.7402 Dice=0.0843 (244.3s) VRAM=1707MB
+Epoch 2/15 : loss=0.2753 Dice=0.0897 (229.8s) VRAM=1707MB
+Epoch 3/15 : loss=0.2530 Dice=0.0877 (236.2s) VRAM=1707MB
+Epoch 4/15 : loss=0.2404 Dice=0.0920 (234.0s) VRAM=1707MB
+Epoch 5/15 : loss=0.1694 Dice=0.1082 (229.5s) VRAM=1707MB
+Epoch 6/15 : loss=0.1144 Dice=0.1174 (238.7s) VRAM=1707MB
+Epoch 7/15 : loss=0.0917 Dice=0.1169 (242.9s) VRAM=1707MB
+Epoch 8/15 : loss=0.0845 Dice=0.1180 (237.9s) VRAM=1707MB
+Epoch 9/15 : loss=0.0737 Dice=0.1196 (231.5s) VRAM=1707MB
+Epoch 10/15 : loss=0.0641 Dice=0.1201 (228.8s) VRAM=1707MB
+Epoch 11/15 : loss=0.0565 Dice=0.1214 (228.8s) VRAM=1707MB
+Epoch 12/15 : loss=0.0510 Dice=0.1213 (228.4s) VRAM=1707MB
+Epoch 13/15 : loss=0.0494 Dice=0.1215 (229.6s) VRAM=1707MB
+Epoch 14/15 : loss=0.0430 Dice=0.1233 (232.5s) VRAM=1707MB

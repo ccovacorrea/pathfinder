@@ -1,0 +1,1 @@
+Remplacement de la Dice Loss par une Tversky Loss (alpha=0.3, beta=0.7) et ajout d'une inférence TTA D4 avec optimisation du seuil pour mieux gérer le fort déséquilibre de classes.

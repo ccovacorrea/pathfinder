@@ -1,3 +1,4 @@
+
 """Données du défi Pathfinder : téléchargement, chargement, soumission.
 
     from pathfinder_data import load_train, load_test, save_submission, dice_score

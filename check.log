@@ -1,0 +1,6 @@
+train : (5000, 512, 512) (5000, 512, 512) | test : (2000, 512, 512)
+fraction de pixels positifs dans les masques : 0.0032
+Dice (validation), seuillage : 0.2927
+device : cuda | AMP fp16 : True
+Paramètres : 343,370
+Sanity check OK: VRAM max=2099 Mo
